@@ -1,0 +1,25 @@
+# SSL 证书验证临时文件
+.well-known/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Node / 构建产物
+node_modules/
+dist/
+*.local
+.env
+
+# Cloudflare Wrangler
+.wrangler/
+
+# 本地代理临时记忆目录
+.workbuddy/
+
+# 旧构建产物备份
+_built_backup/

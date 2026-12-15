@@ -1,0 +1,26 @@
+name = "hienedu-api"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# ============================================================
+# Cloudflare D1 免费 SQLite 数据库绑定
+# 1. 运行: npm run db:create
+# 2. 将终端输出的 database_id 替换到下方占位符
+# ============================================================
+[[d1_databases]]
+binding = "DB"
+database_name = "hienedu-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# 允许跨域的前端域名，多个用逗号分隔；开发阶段可保留 *
+ALLOWED_ORIGINS = "*"
+# 微信小程序 AppID（后续小程序开发时填入）
+WECHAT_APPID = ""
+# 本地开发时允许使用模拟微信登录；上线生产环境请改为 "false"
+DEV_AUTH_BYPASS = "true"
+
+# 敏感密钥不要写进本文件，请使用 wrangler secret put 注入：
+#   npx wrangler secret put WECHAT_APPSECRET
+#   npx wrangler secret put JWT_SECRET
+#   npx wrangler secret put ADMIN_TOKEN
