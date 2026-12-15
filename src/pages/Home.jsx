@@ -108,10 +108,10 @@ export default function Home() {
       <HomeSection name="teachers" moreTo="/teachers" moreKey="action.viewAllTeachers">
         <div className="grid grid-2">{TEACHERS_DATA.filter((x) => x.featured).map((it) => <TeacherCard key={it.slug} it={it} />)}</div>
       </HomeSection>
-      <section className="section--alt"><AboutBlock home /></section>
-      <HomeSection id="blog" name="blog" moreTo="/blog" moreKey="action.viewAllBlog">
+      <HomeSection alt id="blog" name="blog" moreTo="/blog" moreKey="action.viewAllBlog">
         <div className="grid grid-2">{ARTICLES_DATA.slice(0, 2).map((p) => <ArticleCard key={p.slug} p={p} onSelect={setArticle} />)}</div>
       </HomeSection>
+      <section><AboutBlock home /></section>
       <HomeSection alt name="testimonials">
         <div className="grid grid-2">
           {REVIEWS.map(([src, k]) => (

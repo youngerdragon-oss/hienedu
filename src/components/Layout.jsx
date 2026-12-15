@@ -6,8 +6,8 @@ const NAV = [
   ['/', 'nav.home', { end: true }],
   ['/courses', 'nav.courses'],
   ['/teachers', 'nav.teachers'],
-  ['/about', 'nav.about'],
   ['/blog', 'nav.blog'],
+  ['/about', 'nav.about'],
   ['/booking', 'nav.booking', { cta: true }],
 ]
 
